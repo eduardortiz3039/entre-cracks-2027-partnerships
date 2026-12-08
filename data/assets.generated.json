@@ -1,0 +1,353 @@
+{
+  "logos": [
+    {
+      "name": "Agencia para el Desarrollo de Industrias Creativas y Digitales de Jalisco",
+      "src": "/logos/participants/agencia-industrias-creativas-jalisco.png",
+      "group": "participantes"
+    },
+    {
+      "name": "¡Ala Terra!",
+      "src": "/logos/participants/ala-terra.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Amber",
+      "src": "/logos/participants/amber.png",
+      "group": "participantes"
+    },
+    {
+      "name": "AstraZeneca",
+      "src": "/logos/participants/astrazeneca.png",
+      "group": "participantes"
+    },
+    {
+      "name": "BBVA Spark",
+      "src": "/logos/participants/bbva-spark.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Caosarte",
+      "src": "/logos/participants/caosarte.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Cerveza Minerva",
+      "src": "/logos/participants/cerveza-minerva.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Chef Culichi",
+      "src": "/logos/participants/chef-culichi.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Ciudad Creativa Digital",
+      "src": "/logos/participants/ciudad-creativa-digital.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Dimensionalo",
+      "src": "/logos/participants/dimensionalo.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Emprendimiento",
+      "src": "/logos/participants/emprendimiento.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Entrenudos",
+      "src": "/logos/participants/entrenudos.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Essence Perfumes",
+      "src": "/logos/participants/essence-perfumes.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Galditi",
+      "src": "/logos/participants/galditi.png",
+      "group": "participantes"
+    },
+    {
+      "name": "GCX Game Conference MX",
+      "src": "/logos/participants/gcx-game-conference-mx.png",
+      "group": "participantes"
+    },
+    {
+      "name": "HUHO",
+      "src": "/logos/participants/huho.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Ideenlab",
+      "src": "/logos/participants/ideenlab.png",
+      "group": "participantes"
+    },
+    {
+      "name": "iNBest",
+      "src": "/logos/participants/inbest.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Jalisco Tech Week",
+      "src": "/logos/participants/jalisco-tech-week.png",
+      "group": "participantes"
+    },
+    {
+      "name": "JAPI Jalisco Paseo Interactivo",
+      "src": "/logos/participants/japi.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Karaokulta",
+      "src": "/logos/participants/karaokulta.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Koen",
+      "src": "/logos/participants/koen.png",
+      "group": "participantes"
+    },
+    {
+      "name": "LeMar",
+      "src": "/logos/participants/lemar.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Logística Ruiz",
+      "src": "/logos/participants/logistica-ruiz.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Loud",
+      "src": "/logos/participants/loud.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Molécula Digital",
+      "src": "/logos/participants/molecula-digital.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Mow",
+      "src": "/logos/participants/mow.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Mutuo",
+      "src": "/logos/participants/mutuo.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Neufeld",
+      "src": "/logos/participants/neufeld.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Nicolás Negrete Cantina Mexicana",
+      "src": "/logos/participants/nicolas-negrete-cantina-mexicana.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Nómada",
+      "src": "/logos/participants/nomada.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Öppen",
+      "src": "/logos/participants/oppen.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Posadey",
+      "src": "/logos/participants/posadey.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Red de Centros de Innovación",
+      "src": "/logos/participants/red-de-centros-de-innovacion.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Reto Zapopan",
+      "src": "/logos/participants/reto-zapopan.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Skills Innovation",
+      "src": "/logos/participants/skills-innovation.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Synergy",
+      "src": "/logos/participants/synergy.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Tecnológico de Monterrey",
+      "src": "/logos/participants/tecnologico-de-monterrey.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Universidad Marista de Guadalajara",
+      "src": "/logos/participants/universidad-marista-de-guadalajara.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Vizcarra Media",
+      "src": "/logos/participants/vizcarra-media.png",
+      "group": "participantes"
+    },
+    {
+      "name": "We Evolv",
+      "src": "/logos/participants/we-evolv.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Whisper Tequila",
+      "src": "/logos/participants/whisper-tequila.png",
+      "group": "participantes"
+    },
+    {
+      "name": "XR Business Solutions",
+      "src": "/logos/participants/xr-business-solutions.png",
+      "group": "participantes"
+    },
+    {
+      "name": "Zapopan Daily",
+      "src": "/logos/participants/zapopan-daily.png",
+      "group": "participantes"
+    }
+  ],
+  "editions": {
+    "I": [
+      {
+        "src": "/images/events/first-edition/01-panel-en-escenario.jpg",
+        "alt": "Panel en el escenario frente al público, primera edición de Entre Cracks",
+        "tags": [
+          "panel",
+          "en",
+          "escenario"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/02-networking.jpg",
+        "alt": "Asistentes y panelistas conversando durante el networking, primera edición",
+        "tags": [
+          "networking"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/03-conversacion-panelistas.jpg",
+        "alt": "Panelistas durante una conversación en el escenario, primera edición",
+        "tags": [
+          "conversacion",
+          "panelistas"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/04-momento-previo.jpg",
+        "alt": "Dos participantes conversando antes del panel, primera edición",
+        "tags": [
+          "momento",
+          "previo"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/05-publico-atento.jpg",
+        "alt": "Público atento durante el panel, primera edición",
+        "tags": [
+          "publico",
+          "atento"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/06-publico-sala.jpg",
+        "alt": "Sala con asistentes durante la conversación, primera edición",
+        "tags": [
+          "publico",
+          "sala"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/07-asistente-grabando.jpg",
+        "alt": "Asistente grabando el panel con su teléfono, primera edición",
+        "tags": [
+          "asistente",
+          "grabando"
+        ]
+      },
+      {
+        "src": "/images/events/first-edition/08-foto-grupal-panelistas.jpg",
+        "alt": "Foto grupal de panelistas y organizadores, primera edición",
+        "tags": [
+          "foto",
+          "grupal",
+          "panelistas"
+        ]
+      }
+    ],
+    "II": [
+      {
+        "src": "/images/events/second-edition/01-sala-panel-azul.jpg",
+        "alt": "Sala con iluminación azul durante el panel, segunda edición",
+        "tags": [
+          "sala",
+          "panel",
+          "azul"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/02-panelistas-en-escenario.jpg",
+        "alt": "Panelistas conversando en el escenario, segunda edición",
+        "tags": [
+          "panelistas",
+          "en",
+          "escenario"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/03-sala-completa.jpg",
+        "alt": "Vista general de la sala con público y panel, segunda edición",
+        "tags": [
+          "sala",
+          "completa"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/04-foto-grupal.jpg",
+        "alt": "Foto grupal de panelistas y moderador, segunda edición",
+        "tags": [
+          "foto",
+          "grupal"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/05-bloque-i.jpg",
+        "alt": "Panelistas durante el Bloque I, segunda edición",
+        "tags": [
+          "bloque",
+          "i"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/06-cena-bienvenida.jpg",
+        "alt": "Cena de bienvenida con panelistas y equipo organizador, segunda edición",
+        "tags": [
+          "cena",
+          "bienvenida"
+        ]
+      },
+      {
+        "src": "/images/events/second-edition/07-funkos-personalizados.jpg",
+        "alt": "Panelistas mostrando los funkos personalizados de Entre Cracks, segunda edición",
+        "tags": [
+          "funkos",
+          "personalizados"
+        ]
+      }
+    ]
+  }
+}
